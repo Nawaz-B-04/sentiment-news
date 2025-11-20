@@ -1,0 +1,71 @@
+/* Navbar container */
+.navbar-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 20px;
+  background: white;
+  border-radius: 20px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.06);
+  margin-bottom: 25px;
+}
+
+/* Regular buttons */
+.navbar-btn {
+  padding: 10px 18px;
+  background: #f1f5f9;
+  border: 1px solid #cbd5e1;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 600;
+  color: #374151;
+  transition: 0.25s;
+}
+
+/* Hover */
+.navbar-btn:hover {
+  background: #e2e8f0;
+  transform: translateY(-2px);
+}
+
+/* ACTIVE BUTTON — FIXED & VISIBLE */
+.navbar-btn.active {
+  background: linear-gradient(90deg, #0b5cff, #1e80ff);
+  color: white !important;
+  border-color: #0b5cff;
+  box-shadow: 0 4px 12px rgba(11,92,255,0.35);
+}
+
+/* FINAL FIX: make ministry navbar sticky */
+.ministry-sticky {
+  position: sticky !important;
+  top: 120px !important;   /* adjust if header is taller */
+  background: #ffffff;
+  z-index: 999;
+}
+
+/* ensure parents allow sticky */
+.container, 
+.dashboard-wrapper, 
+.app-main {
+  overflow: visible !important;
+}
+
+html, body {
+  height: 100%;
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+
+main.app-main {
+  position: relative;
+}
+
+.ministry-sticky {
+  position: sticky !important;
+  top: 120px !important; /* BELOW YOUR BLUE HEADER */
+  z-index: 1000 !important;
+  background: white;
+}
